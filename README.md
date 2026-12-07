@@ -25,6 +25,9 @@ This repository relies on the [Binder](https://mybinder.readthedocs.io/en/latest
 
 References to IEX Cloud, Alpha Vantage, or any other third-party platform, product, data, or API provider in this repository is for illustrative and educational purposes only, and should not be construed as an endorsement of that product or company by J.P. Morgan Chase & Co. or its affiliates.
 
+## Related MCP tools
+
+- [US Treasury Fiscal Data MCP](https://mcpstamp.com/free-servers/us-treasury-fiscal-data-mcp/) gives AI assistants zero-key access to official Treasury debt, interest rate, and fiscal datasets.
 
 ## License
 This software is licensed under the Apache 2.0 license. See the [LICENSE](LICENSE) file for details.
